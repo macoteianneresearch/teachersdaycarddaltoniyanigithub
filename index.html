@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Happy Teacher's Day 🎉</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="scene">
+    <header class="header">
+      <h1>Happy Teacher's Day!</h1>
+      <p class="subtitle">Click the gift box to open a surprise 🎁</p>
+    </header>
+
+    <main class="main">
+      <div class="card">
+        <button id="giftBtn" class="gift" aria-label="Open gift">
+          <svg viewBox="0 0 120 120" class="gift-svg" xmlns="http://www.w3.org/2000/svg" role="img">
+            <defs>
+              <linearGradient id="ribbon" x1="0" x2="1"><stop offset="0" stop-color="#4a90e2"/><stop offset="1" stop-color="#8ab6f9"/></linearGradient>
+            </defs>
+            <rect x="10" y="35" width="100" height="65" rx="6" ry="6" fill="#e6f0ff" stroke="#4a90e2" stroke-width="2"/>
+            <rect x="22" y="20" width="76" height="20" rx="4" fill="url(#ribbon)"/>
+            <rect x="54" y="12" width="12" height="48" fill="url(#ribbon)"/>
+            <rect id="lid" x="8" y="30" width="104" height="12" rx="6" fill="#8ab6f9" stroke="#4a90e2" stroke-width="1.5"/>
+            <g id="bow" transform="translate(60,26)">
+              <path d="M0,0 C-16,-10 -26,-2 -16,6 z" fill="#4a90e2"/>
+              <path d="M0,0 C16,-10 26,-2 16,6 z" fill="#4a90e2"/>
+            </g>
+          </svg>
+        </button>
+
+        <div id="inside" class="inside" aria-hidden="true">
+          <svg viewBox="0 0 120 120" class="flower" xmlns="http://www.w3.org/2000/svg" role="img">
+            <g transform="translate(60,60)">
+              <circle r="8" fill="#FFD166"/>
+              <g id="petals">
+                <ellipse rx="10" ry="20" transform="rotate(0)" fill="#4a90e2"/>
+                <ellipse rx="10" ry="20" transform="rotate(45)" fill="#4a90e2"/>
+                <ellipse rx="10" ry="20" transform="rotate(90)" fill="#4a90e2"/>
+                <ellipse rx="10" ry="20" transform="rotate(135)" fill="#4a90e2"/>
+              </g>
+              <rect x="-4" y="8" width="8" height="28" rx="4" fill="#6AB04A"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </main>
+
+    <canvas id="confetti"></canvas>
+
+    <footer class="footer">
+      <small>💙 Thank you for your guidance and patience. Happy Teacher's Day! 💙</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
